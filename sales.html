@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sales</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div class="sidebar">
+      <h2>Menzbek Pharmacy</h2>
+        <a href="dashboard.html"><i class="fas fa-arrow-left"></i> Dashboard</a>
+      <a class="active" href="sales.html"><i class="fas fa-tag"></i>Sales</a>
+    </div>
+
+    <div class="main">
+      <h1>Record Sale</h1>
+
+    <form class="form" id="salesForm" action="sales.php" method="POST">
+    <input type="text" name="customer_name" placeholder="Enter Customer's Name" required />
+    <input type="text" name="drug_name" placeholder="Enter Drug Name" required />
+    <input type="number" name="quantity" placeholder="Quantity" required />
+    <input type="number" name="total_amount" placeholder="Total Amount" required />
+    <button type="submit" id="saleSave">Save Sale</button>
+</form>
+
+    </div>
+    <!-- <script src="script.js"></script> -->
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Suppliers</title>
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div class="sidebar">
+      <h2>Menzbek Pharmacy</h2>
+      <a href="dashboard.html"><i class="fas fa-arrow-left"></i></a>
+      <a class="active" href="suppliers.html">Suppliers</a>
+    </div>
+
+    <div class="main">
+      <h1>Add Supplier</h1>
+      
+      <form class="form" method="POST" action="suppliers.php">
+    <input type="text" name="supplier_name" placeholder="Supplier's Name" required />
+    <input type="text" name="contact_info" placeholder="Contact Info" />
+    <button type="submit">Add Supplier</button>
+</form>
+    
+    </div>
+    <!-- <script src="script.js"></script> -->
+  </body>
+</html>

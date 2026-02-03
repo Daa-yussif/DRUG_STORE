@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Drugs</title>
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="overlay"></div>
+
+      <h2>Menzbek Pharmacy</h2>
+      <a href="dashboard.html"><i class="fas fa-arrow-left"></i></a>
+
+        <a href="drugs.html"><i class="fas fa-capsules"></i>Drugs</a>
+        <a href="customers.html"><i class="fas fa-user-cog"></i>Admin Details</a>
+        <a href="suppliers.html"><i class="fas fa-truck"></i>Suppliers</a>
+        <a href="sales.html"> <i class="fas fa-tag"></i>Sales</a>
+      </nav>
+    </div>
+
+    <div class="main">
+      <h1>Add Drug</h1>
+      <form class="form" method="POST" action="drug.php">
+    <input type="text" name="drug_name" placeholder="Drug Name" required />
+    <input type="text" name="category" placeholder="Category" />
+    <input type="number" step="0.01" name="price" placeholder="Price" />
+    <input type="number" name="stock_quantity" placeholder="Quantity in Stock" />
+    
+    <label for="mfg_date">Manufacturing Date</label>
+    <input type="date" name="mfg_date" id="mfg_date" />
+    
+    <label for="expiry_date">Expiry Date</label>
+    <input type="date" name="expiry_date" id="expiry_date" />
+    
+    <input type="text" name="supplier_name" placeholder="Enter Supplier's Name" required />
+    
+    <br />
+    <button type="submit">Add Drug</button>
+</form>
+
+     
+    </div>
+    <!-- <script src="script.js"></script> -->
+  </body>
+</html>

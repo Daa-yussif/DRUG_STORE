@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Customers</title>
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div class="sidebar">
+      <h2>Menzbek Pharmacy</h2>
+      <a href="dashboard.html"><i class="fas fa-arrow-left"></i></a>
+      <a class="active" href="customers.html"><i class="fas fa-user-circle"></i>Admin</a>
+      
+    </div>
+
+    <div class="main">
+      <h1>Admin Info</h1>
+
+     <form class="form" method="POST" action="customers.php">
+    <input type="text" name="customer_name" placeholder="Admin Name" required />
+    <input type="text" name="phone_number" placeholder="Phone Number" />
+    <button type="submit">Add</button>
+</form>
+    </div>
+    <!-- <script src="script.js"></script> -->
+  </body>
+</html>
